@@ -2,13 +2,13 @@
 
 **Product & GTM Engineer · Full-stack Developer** · Age 20 · 9200 Appels, Dendermonde, Belgium
 
-> Product & GTM engineer and full-stack developer building thoughtful web products with AI, automation, and a sharp eye for detail.
+> Product & GTM Engineer at Saply.ai, hospitality team member at Stokerij Rubbens, and Applied Computer Science graduate from HOGENT.
 
 ## About
 
-I work where product thinking and engineering meet. I enjoy turning rough ideas into clear interfaces, reliable systems, and features that feel considered from the first click to the final detail.
+At Saply.ai, I build customer-facing features and internal tools and run go-to-market experiments. I also work at Stokerij Rubbens, where I help with events and guest service.
 
-Most of my work lives on the web, across React, TypeScript, Node.js, and AI tooling. I care about speed, structure, and usability, and I like being close to both the product decisions and the implementation.
+I earned my Bachelor of Applied Computer Science at HOGENT. Most of my engineering work is on the web with React, TypeScript, Node.js, and AI tooling.
 
 ## Contact
 
@@ -20,7 +20,7 @@ Most of my work lives on the web, across React, TypeScript, Node.js, and AI tool
 
 ## Experience
 
-### saply.ai _(Full-time)_ — Ghent Metropolitan Area, Belgium
+### Saply.ai _(Full-time)_ — Ghent Metropolitan Area, Belgium
 - **Product & GTM Engineer** — March 2026 - Present
   - Ship customer-facing features and internal tooling for an AI-driven product
   - Run go-to-market experiments and translate results into product decisions
@@ -51,7 +51,7 @@ Most of my work lives on the web, across React, TypeScript, Node.js, and AI tool
   - Support clients with product thinking, web design, and implementation
 
 
-### Stokerij Rubbens _(Student Job)_ — Wichelen, Belgium
+### Stokerij Rubbens _(Hospitality)_ — Wichelen, Belgium
 - **All-round Employee** — May 2024 - Present
   - Setting up events and parties
   - Food service and delivery

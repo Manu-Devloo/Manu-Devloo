@@ -9,15 +9,15 @@
     "website": "https://www.manudevloo.com",
     "linkedin": "https://www.linkedin.com/in/Manu-Devloo",
     "github": "https://github.com/Manu-Devloo",
-    "shortBio": "Product & GTM engineer and full-stack developer building thoughtful web products with AI, automation, and a sharp eye for detail."
+    "shortBio": "Product & GTM Engineer at Saply.ai, hospitality team member at Stokerij Rubbens, and Applied Computer Science graduate from HOGENT."
   },
   "about": [
-    "I work where product thinking and engineering meet. I enjoy turning rough ideas into clear interfaces, reliable systems, and features that feel considered from the first click to the final detail.",
-    "Most of my work lives on the web, across React, TypeScript, Node.js, and AI tooling. I care about speed, structure, and usability, and I like being close to both the product decisions and the implementation."
+    "At Saply.ai, I build customer-facing features and internal tools and run go-to-market experiments. I also work at Stokerij Rubbens, where I help with events and guest service.",
+    "I earned my Bachelor of Applied Computer Science at HOGENT. Most of my engineering work is on the web with React, TypeScript, Node.js, and AI tooling."
   ],
   "experiences": [
     {
-      "company": "saply.ai",
+      "company": "Saply.ai",
       "location": "Ghent Metropolitan Area, Belgium",
       "type": "Full-time",
       "positions": [
@@ -91,7 +91,7 @@
     {
       "company": "Stokerij Rubbens",
       "location": "Wichelen, Belgium",
-      "type": "Student Job",
+      "type": "Hospitality",
       "positions": [
         {
           "title": "All-round Employee",
