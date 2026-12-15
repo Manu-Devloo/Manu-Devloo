@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <title>Noted</title>
+  <defs>
+    <pattern id="lines" width="800" height="59" patternUnits="userSpaceOnUse">
+      <path d="M0 58H800" stroke="#99b7d5" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="rings" width="69" height="64" patternUnits="userSpaceOnUse">
+      <circle cx="48" cy="33" r="10" fill="#262524"/>
+      <path d="M48 33C46 10 5 13 5 33" fill="none" stroke="#292827" stroke-width="9" stroke-linecap="round"/>
+      <path d="M45 28C38 14 12 17 6 29" fill="none" stroke="#95938d" stroke-width="2.5"/>
+    </pattern>
+  </defs>
+  <path fill="#ffcc47" d="M0 0H960V600H0Z"/>
+  <g transform="translate(65 8) rotate(-8 425 300)">
+    <rect x="34" y="-120" width="807" height="972" rx="14" fill="#262525"/>
+    <rect x="32" y="-120" width="801" height="968" rx="14" fill="#e1d7bc"/>
+    <path d="M825-120V880" stroke="#b3a78c" stroke-width="2"/>
+    <path d="M26-120H819V880H26Z" fill="#fffdf3"/>
+    <path d="M26-120H819V880H26Z" fill="url(#lines)"/>
+    <path d="M112-120V880" stroke="#ef9b8e" stroke-width="2"/>
+    <path d="M0-120H69V880H0Z" fill="url(#rings)"/>
+    <path d="M190 351Q465 334 729 360L716 417Q450 391 178 421Z" fill="#ffda38" opacity=".8"/>
+    <g fill="none" stroke="#163e99" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="15" d="M212 384C232 319 257 212 264 196C276 166 271 312 316 369C325 311 373 170 404 166M420 280C383 248 341 361 381 368C420 372 450 269 419 275C395 282 413 327 489 287M535 203C506 248 453 373 484 373C507 372 539 337 551 316M459 258L576 249M531 335C579 334 613 274 580 278C552 282 511 377 565 374C588 374 608 354 627 331M699 301C684 244 596 371 633 377C668 382 737 241 763 193C743 240 661 399 716 373L753 346"/>
+      <path stroke-width="7" d="M223 434Q432 399 695 431Q562 426 468 444"/>
+    </g>
+  </g>
+</svg>

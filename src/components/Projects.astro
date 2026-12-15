@@ -1,9 +1,7 @@
 ---
 import resume from '../data/resume.json';
 import Icon from './Icon.astro';
-const projects = [...resume.projects].sort((a, b) =>
-  Number(!!b.featured) - Number(!!a.featured) || Number(b.year) - Number(a.year)
-);
+const { projects } = resume;
 ---
 
 <section id="work" class="wrap block">
@@ -22,28 +20,28 @@ const projects = [...resume.projects].sort((a, b) =>
   </div>
   <div class="projects">
     {projects.map((p) => (
-      <article class:list={{ featured: p.featured }}>
-        <a href={p.url} target="_blank" rel="noopener">
-          <div class="cover" aria-hidden="true">
-            <img src={p.image} alt="" loading="lazy" />
-            {p.url.includes('deriethoeve') && <span>De Riethoeve</span>}
-          </div>
-          <div class="project-body">
-            <span class="byline">
-              {p.year} &nbsp; / &nbsp; {p.role}
-            </span>
-            <h3>
+      <article class:list={{ featured: p.featured, website: p.website }}>
+        <div class="cover" aria-hidden="true">
+          <img src={p.image} alt="" loading="lazy" />
+          {p.url.includes('deriethoeve') && <span>De Riethoeve</span>}
+        </div>
+        <div class="project-body">
+          <span class="byline">
+            {p.year} &nbsp; / &nbsp; {p.role}
+          </span>
+          <h3>
+            <a href={p.url} target="_blank" rel="noopener">
               {p.title} <Icon name="arrow" />
-            </h3>
-            <p>{p.description}</p>
-            <small>{p.technologies.join(' · ')}</small>
-          </div>
-        </a>
-        {p.github && (
-          <a href={p.github}>
-            GitHub <Icon name="arrow" />
-          </a>
-        )}
+            </a>
+          </h3>
+          <p>{p.description}</p>
+          <small>{p.technologies.join(' · ')}</small>
+          {p.github && (
+            <a class="source" href={p.github} target="_blank" rel="noopener" aria-label={p.title + ' on GitHub'}>
+              GitHub <Icon name="arrow" />
+            </a>
+          )}
+        </div>
       </article>
     ))}
   </div>

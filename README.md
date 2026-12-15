@@ -145,14 +145,20 @@ Dutch (native) • English (professional) • French (basic)
 
 - **Saply.ai** (2026) — [www.saply.ai](https://www.saply.ai/deal-intelligence/)
   I helped build candidate matching for Saply’s Deal Intelligence. Recruiters can turn a client’s email into a ranked shortlist of available consultants without leaving Outlook.
-- **Rak Sunakh** (2024) — [thai-ridgeback.eu](https://thai-ridgeback.eu)
-  Designed and built a content-rich website for a Thai Ridgeback kennel, helping prospective owners understand breeding, pedigree, health guarantees, and support resources with clarity and trust.
-- **DevKin Website** (2023) — [devkin.be](https://devkin.be)
-  Built a clear, conversion-focused website for an appliance repair and sales business, combining service information, warranty details, customer support, and trust signals into a stronger local presence.
+- **Noted** (2025) — [github.com](https://github.com/Manu-Devloo/Noted)
+  “What did we agree on at the last meeting?” Noted uses your own notes to answer. I wrote a Netlify function that sends them to OpenAI with your question.
+- **CTFd Container Challenges** (2026) — [github.com](https://github.com/Manu-Devloo/Bachelorproef)
+  For my bachelor’s thesis, I built a CTFd plugin that gives each team its own Docker container. It caps CPU and memory use and removes the container when time runs out.
+- **Delaware Shopfloor** (2025) — [two025-react-gent9.onrender.com](https://two025-react-gent9.onrender.com)
+  I led the frontend work on a factory dashboard at HOGENT. Teams can check which machines are running at each site and plan maintenance. Sign-in required.
+- **BookShare** (2025) — [frontendweb-2425-manu-devloo-1.onrender.com](https://frontendweb-2425-manu-devloo-1.onrender.com) · [source](https://github.com/HoGent-Projects/frontendweb-2425-Manu-Devloo)
+  BookShare lets readers upload books, search the catalogue and read in the browser. I built the React reader and the TypeScript API behind it.
 - **De Riethoeve** (2026) — [www.deriethoeve.be](https://www.deriethoeve.be/)
-  Designed and built a fast brochure site for Hoevecamperplaats De Riethoeve, clearly presenting the stay, amenities, local offerings, and contact details for visitors planning a stop in Assenede.
-- **Delaware Shopfloor App** (2025) — [two025-react-gent9.onrender.com](https://two025-react-gent9.onrender.com)
-  Led the frontend for a manufacturing app used to track sites, machines, and maintenance planning, with a focus on operational clarity and day-to-day usability.
+  A motorhome stop on a farm in Assenede. I designed the site around the questions guests ask before booking a pitch.
+- **Rak Sunakh** (2024) — [thai-ridgeback.eu](https://thai-ridgeback.eu)
+  A website for a Thai Ridgeback kennel, with profiles of the dogs, their pedigrees and advice for new owners.
+- **DevKin** (2023) — [devkin.be](https://devkin.be)
+  I built a bilingual site for an appliance repair shop. Customers can check whether DevKin covers their area and request a visit.
 
 ---
 

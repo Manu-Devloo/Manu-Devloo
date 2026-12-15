@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <title>CTFd Container Challenges</title>
+  <defs>
+    <pattern id="ribs" width="19" height="140" patternUnits="userSpaceOnUse">
+      <path d="M3 0V140M8 0V140" stroke="#90adf9" stroke-width="2"/>
+    </pattern>
+    <g id="container" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+      <g transform="matrix(.866 -.5 0 1 152 88)">
+        <path d="M0 0H320V150H0Z"/>
+        <path d="M9 10H311V140H9Z" fill="url(#ribs)"/>
+      </g>
+      <g transform="matrix(.866 .5 0 1 0 0)">
+        <path d="M0 0H176V150H0Z"/>
+        <path d="M9 10H167V140H9ZM88 10V140M38 10V140M64 10V140M112 10V140M138 10V140M21 98H46M54 98H78M102 98H126M130 98H155"/>
+        <path d="M8 31H18M8 75H18M8 119H18M158 31H168M158 75H168M158 119H168" stroke-width="5"/>
+      </g>
+      <g transform="matrix(.866 -.5 .866 .5 0 0)">
+        <path d="M0 0H320V176H0Z"/>
+        <path d="M9 10H311V166H9Z" fill="url(#ribs)"/>
+      </g>
+    </g>
+  </defs>
+  <path fill="#1544cb" d="M0 0H960V600H0Z"/>
+  <g fill="none" stroke="#f8f6e8" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="7 7">
+    <path d="M0 593L960 39M97 600L959 102M383 600L960 267M0 327L473 600M346 0L960 355M598 0L960 209"/>
+  </g>
+  <text x="56" y="180" font-family="Helvetica,Arial,sans-serif" font-size="143" font-weight="bold" letter-spacing="-9" fill="#f8f6e8">CTFd</text>
+  <g color="#f8f6e8" fill="#1544cb">
+    <use href="#container" x="444" y="331"/>
+    <use href="#container" x="611" y="428"/>
+    <use href="#container" x="444" y="177" color="#1544cb" fill="#f8f6e8"/>
+  </g>
+</svg>

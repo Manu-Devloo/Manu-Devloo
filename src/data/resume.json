@@ -180,38 +180,70 @@
       "github": null
     },
     {
-      "title": "Rak Sunakh",
-      "url": "https://thai-ridgeback.eu",
-      "image": "/assets/images/projects/rak-sunakh.webp",
-      "description": "Designed and built a content-rich website for a Thai Ridgeback kennel, helping prospective owners understand breeding, pedigree, health guarantees, and support resources with clarity and trust.",
+      "title": "Noted",
+      "url": "https://github.com/Manu-Devloo/Noted",
+      "image": "/assets/images/projects/noted.svg",
+      "description": "“What did we agree on at the last meeting?” Noted uses your own notes to answer. I wrote a Netlify function that sends them to OpenAI with your question.",
       "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript"
+        "React",
+        "OpenAI",
+        "Netlify Functions",
+        "Blobs"
       ],
-      "year": "2024",
+      "year": "2025",
       "role": "Solo Developer",
       "github": null
     },
     {
-      "title": "DevKin Website",
-      "url": "https://devkin.be",
-      "image": "/assets/images/projects/devkin.webp",
-      "description": "Built a clear, conversion-focused website for an appliance repair and sales business, combining service information, warranty details, customer support, and trust signals into a stronger local presence.",
+      "title": "CTFd Container Challenges",
+      "url": "https://github.com/Manu-Devloo/Bachelorproef",
+      "image": "/assets/images/projects/containers.svg",
+      "description": "For my bachelor’s thesis, I built a CTFd plugin that gives each team its own Docker container. It caps CPU and memory use and removes the container when time runs out.",
       "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript"
+        "Python",
+        "Docker Engine API",
+        "CTFd",
+        "pytest"
       ],
-      "year": "2023",
-      "role": "Solo Developer",
+      "year": "2026",
+      "role": "Bachelor’s thesis at HOGENT",
       "github": null
+    },
+    {
+      "title": "Delaware Shopfloor",
+      "url": "https://two025-react-gent9.onrender.com",
+      "image": "/assets/images/projects/shopfloor.svg",
+      "description": "I led the frontend work on a factory dashboard at HOGENT. Teams can check which machines are running at each site and plan maintenance. Sign-in required.",
+      "technologies": [
+        "React",
+        "Bootstrap",
+        "API integration"
+      ],
+      "year": "2025",
+      "role": "Project Lead · Frontend Developer",
+      "github": null
+    },
+    {
+      "title": "BookShare",
+      "url": "https://frontendweb-2425-manu-devloo-1.onrender.com",
+      "image": "/assets/images/projects/bookshare.webp",
+      "description": "BookShare lets readers upload books, search the catalogue and read in the browser. I built the React reader and the TypeScript API behind it.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Koa",
+        "Prisma",
+        "MySQL"
+      ],
+      "year": "2025",
+      "role": "Full-stack Developer",
+      "github": "https://github.com/HoGent-Projects/frontendweb-2425-Manu-Devloo"
     },
     {
       "title": "De Riethoeve",
       "url": "https://www.deriethoeve.be/",
       "image": "/assets/images/projects/deriethoeve.webp",
-      "description": "Designed and built a fast brochure site for Hoevecamperplaats De Riethoeve, clearly presenting the stay, amenities, local offerings, and contact details for visitors planning a stop in Assenede.",
+      "description": "A motorhome stop on a farm in Assenede. I designed the site around the questions guests ask before booking a pitch.",
       "technologies": [
         "HTML",
         "CSS",
@@ -219,21 +251,38 @@
       ],
       "year": "2026",
       "role": "Solo Developer",
-      "github": null
+      "github": null,
+      "website": true
     },
     {
-      "title": "Delaware Shopfloor App",
-      "url": "https://two025-react-gent9.onrender.com",
-      "image": "/assets/images/projects/shopfloor.svg",
-      "description": "Led the frontend for a manufacturing app used to track sites, machines, and maintenance planning, with a focus on operational clarity and day-to-day usability.",
+      "title": "Rak Sunakh",
+      "url": "https://thai-ridgeback.eu",
+      "image": "/assets/images/projects/rak-sunakh.webp",
+      "description": "A website for a Thai Ridgeback kennel, with profiles of the dogs, their pedigrees and advice for new owners.",
       "technologies": [
-        "React",
-        "Bootstrap",
-        "API Integration"
+        "HTML",
+        "CSS",
+        "JavaScript"
       ],
-      "year": "2025",
-      "role": "Project Lead · Frontend Developer",
-      "github": null
+      "year": "2024",
+      "role": "Solo Developer",
+      "github": null,
+      "website": true
+    },
+    {
+      "title": "DevKin",
+      "url": "https://devkin.be",
+      "image": "/assets/images/projects/devkin.webp",
+      "description": "I built a bilingual site for an appliance repair shop. Customers can check whether DevKin covers their area and request a visit.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "year": "2023",
+      "role": "Solo Developer",
+      "github": null,
+      "website": true
     }
   ],
   "skills": [
