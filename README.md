@@ -148,6 +148,8 @@ Dutch (native) • English (fluent)
 
 ## Selected Projects
 
+- **Saply.ai** (2026) — [www.saply.ai](https://www.saply.ai/deal-intelligence/)
+  I helped build candidate matching for Saply’s Deal Intelligence. Recruiters can turn a client’s email into a ranked shortlist of available consultants without leaving Outlook.
 - **Rak Sunakh** (2024) — [thai-ridgeback.eu](https://thai-ridgeback.eu)
   Designed and built a content-rich website for a Thai Ridgeback kennel, helping prospective owners understand breeding, pedigree, health guarantees, and support resources with clarity and trust.
 - **DevKin Website** (2023) — [devkin.be](https://devkin.be)

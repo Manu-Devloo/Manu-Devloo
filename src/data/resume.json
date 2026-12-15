@@ -180,6 +180,21 @@
   ],
   "projects": [
     {
+      "title": "Saply.ai",
+      "url": "https://www.saply.ai/deal-intelligence/",
+      "image": "/assets/images/projects/saply.svg",
+      "description": "I helped build candidate matching for Saply’s Deal Intelligence. Recruiters can turn a client’s email into a ranked shortlist of available consultants without leaving Outlook.",
+      "technologies": [
+        "Outlook add-in",
+        "AI matching",
+        "ATS integrations"
+      ],
+      "year": "2026",
+      "role": "Product & GTM Engineer",
+      "featured": true,
+      "github": null
+    },
+    {
       "title": "Rak Sunakh",
       "url": "https://thai-ridgeback.eu",
       "image": "/assets/images/projects/rak-sunakh.webp",

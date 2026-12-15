@@ -1,7 +1,9 @@
 ---
 import resume from '../data/resume.json';
 import Icon from './Icon.astro';
-const projects = [...resume.projects].sort((a, b) => Number(b.year) - Number(a.year));
+const projects = [...resume.projects].sort((a, b) =>
+  Number(!!b.featured) - Number(!!a.featured) || Number(b.year) - Number(a.year)
+);
 ---
 
 <section id="work" class="wrap block">
@@ -20,7 +22,7 @@ const projects = [...resume.projects].sort((a, b) => Number(b.year) - Number(a.y
   </div>
   <div class="projects">
     {projects.map((p) => (
-      <article>
+      <article class:list={{ featured: p.featured }}>
         <a href={p.url} target="_blank" rel="noopener">
           <div class="cover" aria-hidden="true">
             <img src={p.image} alt="" loading="lazy" />

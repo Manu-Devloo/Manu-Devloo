@@ -452,6 +452,23 @@ small {
   line-height: 1.55;
   margin: 0 0 0.8em;
 }
+@media (min-width: 681px) {
+  .projects:not(.as-list) .featured {
+    grid-column: 1 / -1;
+  }
+  .projects:not(.as-list) .featured > a {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3vw;
+  }
+  .projects:not(.as-list) .featured .project-body {
+    margin-top: 0;
+  }
+  .projects:not(.as-list) .featured h3 {
+    font-size: clamp(2rem, 3.5vw, 3.2rem);
+  }
+}
 .as-list {
   display: block;
 }
