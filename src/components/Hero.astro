@@ -1,6 +1,11 @@
 ---
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import resume from '../data/resume.json';
 import Icon from './Icon.astro';
+
+const cvPath = '/assets/cv/Manu_Devloo_CV.pdf';
+const cvVersion = createHash('sha256').update(readFileSync(`public${cvPath}`)).digest('hex').slice(0, 12);
 ---
 
 <section class="hero wrap" aria-labelledby="name">
@@ -19,7 +24,7 @@ import Icon from './Icon.astro';
       <a class="button orange" href="#work">
         View work <Icon name="down" />
       </a>
-      <a class="download" href="/assets/cv/Manu_Devloo_CV.pdf" download>
+      <a class="download" href={`${cvPath}?v=${cvVersion}`} download>
         Download CV <Icon name="download" />
       </a>
     </div>
