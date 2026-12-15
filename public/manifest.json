@@ -35,15 +35,15 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff",
+  "theme_color": "#1a1917",
+  "background_color": "#f8f7f2",
   "description": "Portfolio website of Manu Devloo, Web Developer & Software Engineer. View projects, experience, and contact information.",
   "shortcuts": [
     {
       "name": "Projects",
       "short_name": "Projects",
       "description": "View Manu Devloo's projects",
-      "url": "/#projects"
+      "url": "/#work"
     },
     {
       "name": "Contact",

@@ -1,0 +1,30 @@
+<svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg">
+  <title>Shopfloor</title>
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2=".6">
+      <stop stop-color="#f7472c"/><stop offset="1" stop-color="#ac1812"/>
+    </linearGradient>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="100" height="58">
+      <path d="M0 0l100 58M100 0L0 58M0 0v58" stroke="#fff" stroke-opacity=".14" fill="none"/>
+    </pattern>
+    <g id="layer" stroke="#ffab98" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M0 0l200 116v26L0 26z" fill="#641118"/>
+      <path d="M200 116L400 0v26L200 142z" fill="#280c10"/>
+      <path d="M0 0l200-116L400 0 200 116z" fill="#ee402b"/>
+      <path d="M50 0l150-87 150 87-150 87zm50 0l100-58 100 58-100 58z" fill="none"/>
+      <path d="M150 0l50-29 50 29-50 29z" fill="#72131b"/>
+    </g>
+  </defs>
+  <path fill="url(#red)" d="M0 0h960v600H0z"/>
+  <path fill="url(#grid)" d="M0 0h960v600H0z"/>
+  <g transform="translate(550 174)">
+    <use href="#layer" y="232"/>
+    <use href="#layer" y="116"/>
+    <use href="#layer"/>
+    <path d="M0 26v200M200 142v200M400 26v200M200-116V-300M200 374V500" stroke="#ffb5a4" stroke-dasharray="6 6" fill="none"/>
+  </g>
+  <g fill="#fff" font-family="Helvetica,Arial,sans-serif">
+    <text x="54" y="234" font-size="24" letter-spacing="5">DELAWARE</text>
+    <text x="48" y="338" font-weight="bold" font-size="102" letter-spacing="-6">Shopfloor</text>
+  </g>
+</svg>

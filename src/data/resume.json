@@ -182,7 +182,7 @@
     {
       "title": "Rak Sunakh",
       "url": "https://thai-ridgeback.eu",
-      "image": "/assets/images/projects/rak-sunakh.png",
+      "image": "/assets/images/projects/rak-sunakh.webp",
       "description": "Designed and built a content-rich website for a Thai Ridgeback kennel, helping prospective owners understand breeding, pedigree, health guarantees, and support resources with clarity and trust.",
       "technologies": [
         "HTML",
@@ -196,7 +196,7 @@
     {
       "title": "DevKin Website",
       "url": "https://devkin.be",
-      "image": "/assets/images/projects/devkin.png",
+      "image": "/assets/images/projects/devkin.webp",
       "description": "Built a clear, conversion-focused website for an appliance repair and sales business, combining service information, warranty details, customer support, and trust signals into a stronger local presence.",
       "technologies": [
         "HTML",
@@ -224,7 +224,7 @@
     {
       "title": "Delaware Shopfloor App",
       "url": "https://two025-react-gent9.onrender.com",
-      "image": "/assets/images/projects/shopfloor.png",
+      "image": "/assets/images/projects/shopfloor.svg",
       "description": "Led the frontend for a manufacturing app used to track sites, machines, and maintenance planning, with a focus on operational clarity and day-to-day usability.",
       "technologies": [
         "React",
