@@ -1,142 +1,137 @@
 # Manu Devloo
 
-**Product & GTM Engineer · Full-stack Developer** · Age 20 · 9200 Appels, Dendermonde, Belgium
+**Founding Software Engineer** · Age 20 · 9200 Appels, Dendermonde, Belgium
 
-> Product & GTM Engineer at Saply.ai, hospitality team member at Stokerij Rubbens, and Applied Computer Science graduate from HOGENT.
+> Manu Devloo is a founding software engineer at Saply.ai. He builds recruiting tools, websites and custom software in Dendermonde, Belgium.
 
 ## About
 
-At Saply.ai, I build customer-facing features and internal tools and run go-to-market experiments. I also work at Stokerij Rubbens, where I help with events and guest service.
+At Saply.ai, I help consultancies find the right person for a project. I build the tools recruiters use in Outlook and the APIs that connect them to candidate profiles and availability.
 
-I earned my Bachelor of Applied Computer Science at HOGENT. Most of my engineering work is on the web with React, TypeScript, Node.js, and AI tooling.
+I also run Devloo Development in Dendermonde. I work directly with small businesses to design their websites and automate tasks they’d otherwise do by hand.
+
+I earned my bachelor’s degree in Applied Computer Science at HOGENT and spent a semester at NTNU in Norway. I work part-time at Stokerij Rubbens, setting up events and serving guests.
 
 ## Contact
 
 - Email · [contact@manudevloo.com](mailto:contact@manudevloo.com)
 - Phone · +32 468 22 74 25
-- LinkedIn · [Manu-Devloo](https://www.linkedin.com/in/Manu-Devloo)
+- LinkedIn · [manu-devloo](https://www.linkedin.com/in/manu-devloo/)
 - GitHub · [Manu-Devloo](https://github.com/Manu-Devloo)
 - Website · [www.manudevloo.com](https://www.manudevloo.com)
 
 ## Experience
 
-### Saply.ai _(Full-time)_ — Ghent Metropolitan Area, Belgium
-- **Product & GTM Engineer** — March 2026 - Present
-  - Ship customer-facing features and internal tooling for an AI-driven product
-  - Run go-to-market experiments and translate results into product decisions
-  - Bridge product, engineering, and commercial execution in a small senior team
-  - Hybrid from Ghent
-- **Software Developer** — November 2025 - March 2026
-  - Built full-stack product features for an AI-driven platform
-  - Shipped production work across the stack while transitioning into a permanent role
-
-
-### Revolte Studentenraad _(Student Council)_ — Ghent, Belgium
-- **Adviserend Lid Departementale Studentenraad DIT** — March 2026 - Present
-  - Advisory member on the Department IT student council
-  - Representing student interests in programme and policy decisions
-
-
-### Recommand _(Freelance)_ — Remote
-- **Software Engineer** — November 2025 - Present
-  - Deliver web features and integrations as a freelance engineer
-  - Collaborate remotely with the in-house team
-  - Focus on dependable delivery and product-quality execution
+### Saply.ai _(Full-time · Hybrid)_ — Ghent area, Belgium
+- **Founding Software Engineer** — March 2026 - Present
+  - Build the Outlook add-in that matches client requests to available consultants and ranks the results.
+  - Connect applicant tracking systems so recruiters can use the profiles they already maintain.
+  - Build internal tools and test new ways to introduce Saply to potential customers.
+- **Software Developer (freelance)** — November 2025 - March 2026
+  - Worked remotely on Saply’s web application, building both the interface and the APIs behind it.
 
 
 ### Devloo Development _(Freelance)_ — Remote
-- **Self Employed** — May 2025 - Present
-  - Build modern web products with a focus on automation, AI integration, and user-centered design
-  - Work primarily with React, TypeScript, Node.js, and OpenAI tooling
-  - Support clients with product thinking, web design, and implementation
+- **Freelance web developer** — May 2025 - Present
+  - Design and build websites and web apps with React and TypeScript, from the first client conversation through launch.
+  - Develop APIs with Node.js and Koa, connect existing software and automate repetitive tasks with OpenAI.
+  - Help local businesses get found in search and make it easy for visitors to get in touch.
 
 
-### Stokerij Rubbens _(Hospitality)_ — Wichelen, Belgium
-- **All-round Employee** — May 2024 - Present
-  - Setting up events and parties
-  - Food service and delivery
-  - Taking orders from customers
-  - Cashier duties
-  - Customer service and guest relations
+### Stokerij Rubbens _(Part-time)_ — Wichelen, Belgium
+- **Hospitality team member** — May 2024 - Present
+  - Set up events, welcome guests, take orders and handle payments.
+  - Serve food and drinks during events and regular service.
 - **Server** — June 2023 - May 2024
-  - Customer service and hospitality
-  - Beverage service and delivery
+  - Took orders and served drinks to guests.
 
 
-### Dominos _(Student Job)_ — Dendermonde, Belgium
+### Recommand _(Freelance)_ — Remote
+- **Software Engineer** — November 2025 - May 2026
+  - Built web features and integrations as a freelance engineer working remotely with the Recommand team.
+
+
+### delaware BeLux _(Internship · On-site)_ — Ghent area, Belgium
+- **Intern** — February 2026 - March 2026
+  - Researched SAP products during an internship with the Ghent team.
+
+
+### Domino’s _(Student Job)_ — Dendermonde, Belgium
 - **Delivery Driver** — April 2023 - June 2023
-  - Order delivery
-  - Customer service
+  - Delivered orders to customers in Dendermonde.
 
 
 ### Dee Spas _(Internship)_ — Malta
-- **Intern** — March 2023
-  - Set up Slack server for team communication
-  - Website analysis and improvement recommendations
-  - International work experience
+- **Student Intern** — March 2023
+  - Set up Slack for the team and reviewed the company website to recommend improvements.
 
 
-### AluK Belgium _(Student Job)_ — Hamme, Belgium
+### AluK België _(Student Job)_ — Hamme, Belgium
 - **Factory Worker** — August 2022
-  - Production line work
-  - Quality control
-  - Assembly tasks
+  - Assembled products on the production line and checked their quality.
 
 
 ### Lidl Belgium & Luxembourg _(Student Job)_ — De Panne, Belgium
-- **Store Associate** — July 2022
-  - Customer service
-  - Stock management
-  - Cashier duties
+- **Store Clerk** — July 2022
+  - Helped customers, restocked shelves and worked at the checkout.
 
 
 ## Skills
 
-### Frontend Development
-React.js • TypeScript • HTML • CSS • JavaScript
+### Frontend
+React • TypeScript • JavaScript • HTML • CSS • Yarn • responsive design
 
 
-### Backend Development
-Node.js • API Development • SQL • Docker • Python • Java • C++
+### Backend & data
+Node.js • Koa • SQL • API design • Python • Java
 
 
-### Tools & Technologies
-Yarn • GitHub • GitHub Copilot • Microsoft Azure • Netlify • AWS • Planning
+### AI & automation
+OpenAI integrations • candidate matching • workflow automation
 
 
-### Design & Media
-Photoshop • Lightroom • Studio Lighting • Photography
+### Product integrations
+Outlook add-ins • applicant tracking systems • data synchronisation
 
 
-### Microsoft Office
-Word • Excel • PowerPoint • Access
+### Cloud & security
+Docker • Azure • AWS • Netlify • network defence • container isolation
+
+
+### Web design & SEO
+Site structure • search optimisation • interface design
+
+
+### Photography
+Studio lighting • Lightroom • Photoshop
 
 
 ### Languages
-Dutch (native) • English (fluent)
+Dutch (native) • English (professional) • French (basic)
 
 
 ## Education
 
 ### HOGENT
-**Bachelor of Applied Computer Science** (January 2023 - December 2026)
-- Frontend: React.js, TypeScript, HTML, CSS
-- Backend: Node.js, API Development, SQL, Docker
-- Tools & Frameworks: Yarn, GitHub, GitHub Copilot, Microsoft Azure, AWS
-- Software Development & Analysis: Functional analysis, software analysis, costing, planning
-- Networking & Cybersecurity: Networking, network protocols, network defense, threat analysis, Linux
+**Bachelor of Applied Computer Science** (January 2023 - June 2026)
+- Graduated with a Bachelor of Applied Computer Science.
+- For my bachelor’s thesis, I built and tested a CTFd plugin that gives each player or team an isolated Docker environment.
+- Advised HOGENT’s IT department student council, Revolte, on programme and policy decisions.
+
+
+### NTNU
+**Applied Information Technology** (August 2025 - December 2025)
+- Studied for one semester at the Norwegian University of Science and Technology.
 
 
 ### GO Talent Dendermonde
-**Technical Computer Science (Secondary Education)** (September 2017 - June 2023)
-- Web development: HTML, CSS, JavaScript
-- Programming languages: C++, Visual Basic
-- Web design & Computer Science: Web Design, Computer Science
+**Technical Computer Science** (September 2017 - June 2023)
+- Studied web design and development, computer science, C++ and Visual Basic in secondary school.
 
 
 ### KASK Dendermonde
-**Photography (Photography Student)** (September 2019 - June 2023)
-- Photoshop, Lightroom, Studio Lighting, Photography
+**Photography** (September 2019 - June 2023)
+- Practised studio lighting and photo editing with Photoshop and Lightroom.
 
 
 ## Certifications

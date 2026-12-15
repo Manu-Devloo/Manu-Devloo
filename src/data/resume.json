@@ -1,57 +1,79 @@
 {
   "personal": {
     "name": "Manu Devloo",
-    "title": "Product & GTM Engineer · Full-stack Developer",
+    "title": "Founding Software Engineer",
     "profileImage": "/assets/images/profile.jpeg",
     "address": "Bevrijdingslaan 85 A, 9200 Appels, Dendermonde, Belgium",
     "phone": "+32 468 22 74 25",
     "email": "contact@manudevloo.com",
     "website": "https://www.manudevloo.com",
-    "linkedin": "https://www.linkedin.com/in/Manu-Devloo",
+    "linkedin": "https://www.linkedin.com/in/manu-devloo/",
     "github": "https://github.com/Manu-Devloo",
-    "shortBio": "Product & GTM Engineer at Saply.ai, hospitality team member at Stokerij Rubbens, and Applied Computer Science graduate from HOGENT."
+    "shortBio": "Manu Devloo is a founding software engineer at Saply.ai. He builds recruiting tools, websites and custom software in Dendermonde, Belgium."
   },
   "about": [
-    "At Saply.ai, I build customer-facing features and internal tools and run go-to-market experiments. I also work at Stokerij Rubbens, where I help with events and guest service.",
-    "I earned my Bachelor of Applied Computer Science at HOGENT. Most of my engineering work is on the web with React, TypeScript, Node.js, and AI tooling."
+    "At Saply.ai, I help consultancies find the right person for a project. I build the tools recruiters use in Outlook and the APIs that connect them to candidate profiles and availability.",
+    "I also run Devloo Development in Dendermonde. I work directly with small businesses to design their websites and automate tasks they’d otherwise do by hand.",
+    "I earned my bachelor’s degree in Applied Computer Science at HOGENT and spent a semester at NTNU in Norway. I work part-time at Stokerij Rubbens, setting up events and serving guests."
   ],
   "experiences": [
     {
       "company": "Saply.ai",
-      "location": "Ghent Metropolitan Area, Belgium",
-      "type": "Full-time",
+      "location": "Ghent area, Belgium",
+      "type": "Full-time · Hybrid",
       "positions": [
         {
-          "title": "Product & GTM Engineer",
+          "title": "Founding Software Engineer",
           "period": "March 2026 - Present",
           "responsibilities": [
-            "Ship customer-facing features and internal tooling for an AI-driven product",
-            "Run go-to-market experiments and translate results into product decisions",
-            "Bridge product, engineering, and commercial execution in a small senior team",
-            "Hybrid from Ghent"
+            "Build the Outlook add-in that matches client requests to available consultants and ranks the results.",
+            "Connect applicant tracking systems so recruiters can use the profiles they already maintain.",
+            "Build internal tools and test new ways to introduce Saply to potential customers."
           ]
         },
         {
-          "title": "Software Developer",
+          "title": "Software Developer (freelance)",
           "period": "November 2025 - March 2026",
           "responsibilities": [
-            "Built full-stack product features for an AI-driven platform",
-            "Shipped production work across the stack while transitioning into a permanent role"
+            "Worked remotely on Saply’s web application, building both the interface and the APIs behind it."
           ]
         }
       ]
     },
     {
-      "company": "Revolte Studentenraad",
-      "location": "Ghent, Belgium",
-      "type": "Student Council",
+      "company": "Devloo Development",
+      "location": "Remote",
+      "type": "Freelance",
       "positions": [
         {
-          "title": "Adviserend Lid Departementale Studentenraad DIT",
-          "period": "March 2026 - Present",
+          "title": "Freelance web developer",
+          "period": "May 2025 - Present",
           "responsibilities": [
-            "Advisory member on the Department IT student council",
-            "Representing student interests in programme and policy decisions"
+            "Design and build websites and web apps with React and TypeScript, from the first client conversation through launch.",
+            "Develop APIs with Node.js and Koa, connect existing software and automate repetitive tasks with OpenAI.",
+            "Help local businesses get found in search and make it easy for visitors to get in touch."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Stokerij Rubbens",
+      "location": "Wichelen, Belgium",
+      "type": "Part-time",
+      "positions": [
+        {
+          "title": "Hospitality team member",
+          "period": "May 2024 - Present",
+          "responsibilities": [
+            "Set up events, welcome guests, take orders and handle payments.",
+            "Serve food and drinks during events and regular service."
+          ]
+        },
+        {
+          "title": "Server",
+          "period": "June 2023 - May 2024",
+          "responsibilities": [
+            "Took orders and served drinks to guests."
           ]
         }
       ]
@@ -63,59 +85,29 @@
       "positions": [
         {
           "title": "Software Engineer",
-          "period": "November 2025 - Present",
+          "period": "November 2025 - May 2026",
           "responsibilities": [
-            "Deliver web features and integrations as a freelance engineer",
-            "Collaborate remotely with the in-house team",
-            "Focus on dependable delivery and product-quality execution"
+            "Built web features and integrations as a freelance engineer working remotely with the Recommand team."
           ]
         }
       ]
     },
     {
-      "company": "Devloo Development",
-      "location": "Remote",
-      "type": "Freelance",
+      "company": "delaware BeLux",
+      "location": "Ghent area, Belgium",
+      "type": "Internship · On-site",
       "positions": [
         {
-          "title": "Self Employed",
-          "period": "May 2025 - Present",
+          "title": "Intern",
+          "period": "February 2026 - March 2026",
           "responsibilities": [
-            "Build modern web products with a focus on automation, AI integration, and user-centered design",
-            "Work primarily with React, TypeScript, Node.js, and OpenAI tooling",
-            "Support clients with product thinking, web design, and implementation"
+            "Researched SAP products during an internship with the Ghent team."
           ]
         }
       ]
     },
     {
-      "company": "Stokerij Rubbens",
-      "location": "Wichelen, Belgium",
-      "type": "Hospitality",
-      "positions": [
-        {
-          "title": "All-round Employee",
-          "period": "May 2024 - Present",
-          "responsibilities": [
-            "Setting up events and parties",
-            "Food service and delivery",
-            "Taking orders from customers",
-            "Cashier duties",
-            "Customer service and guest relations"
-          ]
-        },
-        {
-          "title": "Server",
-          "period": "June 2023 - May 2024",
-          "responsibilities": [
-            "Customer service and hospitality",
-            "Beverage service and delivery"
-          ]
-        }
-      ]
-    },
-    {
-      "company": "Dominos",
+      "company": "Domino’s",
       "location": "Dendermonde, Belgium",
       "type": "Student Job",
       "positions": [
@@ -123,8 +115,7 @@
           "title": "Delivery Driver",
           "period": "April 2023 - June 2023",
           "responsibilities": [
-            "Order delivery",
-            "Customer service"
+            "Delivered orders to customers in Dendermonde."
           ]
         }
       ]
@@ -135,18 +126,16 @@
       "type": "Internship",
       "positions": [
         {
-          "title": "Intern",
+          "title": "Student Intern",
           "period": "March 2023",
           "responsibilities": [
-            "Set up Slack server for team communication",
-            "Website analysis and improvement recommendations",
-            "International work experience"
+            "Set up Slack for the team and reviewed the company website to recommend improvements."
           ]
         }
       ]
     },
     {
-      "company": "AluK Belgium",
+      "company": "AluK België",
       "location": "Hamme, Belgium",
       "type": "Student Job",
       "positions": [
@@ -154,9 +143,7 @@
           "title": "Factory Worker",
           "period": "August 2022",
           "responsibilities": [
-            "Production line work",
-            "Quality control",
-            "Assembly tasks"
+            "Assembled products on the production line and checked their quality."
           ]
         }
       ]
@@ -167,12 +154,10 @@
       "type": "Student Job",
       "positions": [
         {
-          "title": "Store Associate",
+          "title": "Store Clerk",
           "period": "July 2022",
           "responsibilities": [
-            "Customer service",
-            "Stock management",
-            "Cashier duties"
+            "Helped customers, restocked shelves and worked at the checkout."
           ]
         }
       ]
@@ -190,7 +175,7 @@
         "ATS integrations"
       ],
       "year": "2026",
-      "role": "Product & GTM Engineer",
+      "role": "Founding Software Engineer",
       "featured": true,
       "github": null
     },
@@ -253,68 +238,77 @@
   ],
   "skills": [
     {
-      "title": "Frontend Development",
-      "icon": "FaCode",
+      "title": "Frontend",
       "skills": [
-        "React.js",
+        "React",
         "TypeScript",
+        "JavaScript",
         "HTML",
         "CSS",
-        "JavaScript"
+        "Yarn",
+        "responsive design"
       ]
     },
     {
-      "title": "Backend Development",
-      "icon": "FaServer",
+      "title": "Backend & data",
       "skills": [
         "Node.js",
-        "API Development",
+        "Koa",
         "SQL",
-        "Docker",
+        "API design",
         "Python",
-        "Java",
-        "C++"
+        "Java"
       ]
     },
     {
-      "title": "Tools & Technologies",
-      "icon": "FaTools",
+      "title": "AI & automation",
       "skills": [
-        "Yarn",
-        "GitHub",
-        "GitHub Copilot",
-        "Microsoft Azure",
-        "Netlify",
+        "OpenAI integrations",
+        "candidate matching",
+        "workflow automation"
+      ]
+    },
+    {
+      "title": "Product integrations",
+      "skills": [
+        "Outlook add-ins",
+        "applicant tracking systems",
+        "data synchronisation"
+      ]
+    },
+    {
+      "title": "Cloud & security",
+      "skills": [
+        "Docker",
+        "Azure",
         "AWS",
-        "Planning"
+        "Netlify",
+        "network defence",
+        "container isolation"
       ]
     },
     {
-      "title": "Design & Media",
-      "icon": "FaCamera",
+      "title": "Web design & SEO",
       "skills": [
-        "Photoshop",
+        "Site structure",
+        "search optimisation",
+        "interface design"
+      ]
+    },
+    {
+      "title": "Photography",
+      "skills": [
+        "Studio lighting",
         "Lightroom",
-        "Studio Lighting",
-        "Photography"
-      ]
-    },
-    {
-      "title": "Microsoft Office",
-      "icon": "FaMicrosoft",
-      "skills": [
-        "Word",
-        "Excel",
-        "PowerPoint",
-        "Access"
+        "Photoshop"
       ]
     },
     {
       "title": "Languages",
-      "icon": "FaLanguage",
       "skills": [
         "Dutch (native)",
-        "English (fluent)"
+        "English (professional)",
+        "French (basic)"
       ]
     }
   ],
@@ -322,31 +316,35 @@
     {
       "institution": "HOGENT",
       "degree": "Bachelor of Applied Computer Science",
-      "period": "January 2023 - December 2026",
+      "period": "January 2023 - June 2026",
       "skills": [
-        "Frontend: React.js, TypeScript, HTML, CSS",
-        "Backend: Node.js, API Development, SQL, Docker",
-        "Tools & Frameworks: Yarn, GitHub, GitHub Copilot, Microsoft Azure, AWS",
-        "Software Development & Analysis: Functional analysis, software analysis, costing, planning",
-        "Networking & Cybersecurity: Networking, network protocols, network defense, threat analysis, Linux"
+        "Graduated with a Bachelor of Applied Computer Science.",
+        "For my bachelor’s thesis, I built and tested a CTFd plugin that gives each player or team an isolated Docker environment.",
+        "Advised HOGENT’s IT department student council, Revolte, on programme and policy decisions."
+      ]
+    },
+    {
+      "institution": "NTNU",
+      "degree": "Applied Information Technology",
+      "period": "August 2025 - December 2025",
+      "skills": [
+        "Studied for one semester at the Norwegian University of Science and Technology."
       ]
     },
     {
       "institution": "GO Talent Dendermonde",
-      "degree": "Technical Computer Science (Secondary Education)",
+      "degree": "Technical Computer Science",
       "period": "September 2017 - June 2023",
       "skills": [
-        "Web development: HTML, CSS, JavaScript",
-        "Programming languages: C++, Visual Basic",
-        "Web design & Computer Science: Web Design, Computer Science"
+        "Studied web design and development, computer science, C++ and Visual Basic in secondary school."
       ]
     },
     {
       "institution": "KASK Dendermonde",
-      "degree": "Photography (Photography Student)",
+      "degree": "Photography",
       "period": "September 2019 - June 2023",
       "skills": [
-        "Photoshop, Lightroom, Studio Lighting, Photography"
+        "Practised studio lighting and photo editing with Photoshop and Lightroom."
       ]
     }
   ],
